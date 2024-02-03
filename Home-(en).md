@@ -32,6 +32,10 @@ The following options are available:
 
 An example of a ready-made configuration file can be found directly in the project.
 
+## Authorization
+Some features of the system are not available to ordinary users. To gain access to them, the system administrator must grant the **admin role**
+for the corresponding user (see CustomerRole and Role tables of [A.S.S. database](https://github.com/Sawtooth04/AhaCentralServerDB)).
+
 ## Web application
 You can also use a web application to interact with the system.
 When deploying it, it is important to specify the central server in the "proxy" parameter of the **package file.json**.
