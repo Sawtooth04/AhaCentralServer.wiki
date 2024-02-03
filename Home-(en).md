@@ -36,6 +36,17 @@ An example of a ready-made configuration file can be found directly in the proje
 Some features of the system are not available to ordinary users. To gain access to them, the system administrator must grant the **admin role**
 for the corresponding user (see CustomerRole and Role tables of [A.S.S. database](https://github.com/Sawtooth04/AhaCentralServerDB)).
 
+## Storage Server Roles
+Storage servers can perform two roles:
+1. Standard storage server;
+1. Backup storage server.
+
+The standard storage server receives separate chunks of the file, thus saving storage space.
+The backup of the storage server is received by **all** chunks sent by the central server.
+Thus, the system can be configured both for greater data security and for optimal storage.
+The mood can be thrown out using the web interface or by editing the [A.S.S. database](https://github.com/Sawtooth04/AhaCentralServerDB ))
+((see "Storage Server" and "Storage Server Status" tables).
+
 ## Web application
 You can also use a web application to interact with the system.
 When deploying it, it is important to specify the central server in the "proxy" parameter of the **package file.json**.
